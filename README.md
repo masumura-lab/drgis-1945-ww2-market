@@ -20,6 +20,7 @@
 | 版 | 1.0.0 |
 | 作成者 | 石榑督和 |
 | ライセンス | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.ja) |
+| DOI | [10.5281/zenodo.25132425](https://doi.org/10.5281/zenodo.25132425) |
 
 ### ファイル
 
