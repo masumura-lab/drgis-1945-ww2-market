@@ -59,6 +59,6 @@ id はデータ作成時の整理用の番号で、原図の番号ではない�
 
 ## 引用
 
-出典として石榑督和・「災害復興GISデータアーカイブ」と記載してください。論文等では CITATION.cff（GitHub の「Cite this repository」）または DOI を使ってください。
+出典として石榑督和・災害復興GISデータアーカイブと記載してください。論文等では CITATION.cff（GitHub の「Cite this repository」）または DOI を使ってください。
 
 <!-- drgis:metadata:end -->
