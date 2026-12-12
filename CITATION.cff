@@ -1,0 +1,27 @@
+# このファイルは metadata.yml から自動生成されます。直接編集しないでください。
+cff-version: 1.2.0
+message: このデータを利用する場合は、以下のとおり引用してください。
+type: dataset
+title: 戦後マーケット（東京区部）
+abstract: '第二次世界大戦後の東京区部に現れた「マーケット」の位置を、都市製図社「新興市場地図」をもとに点で示したデータです。
+
+  マーケットとは、特に戦後復興期に使用された用語で、複数の店舗が集合した低層の商業施設を指します。多くは木造の簡素な造りで、戦後は1946年春頃から闇市の場として各地に現れ始めました（石榑・初田
+  2014）。
+
+  280か所を収録し、原図の番号・名称・所在地を属性に持ちます。'
+authors:
+- family-names: 石榑
+  given-names: 督和
+version: 1.0.0
+date-released: '2026-12-12'
+license: CC-BY-4.0
+keywords:
+- 第二次世界大戦
+- 戦災復興
+- 闇市
+- マーケット
+- 商業施設
+- 東京
+- GIS
+url: https://masumura-lab.jp/dr_gis/datasets/drgis-1945-ww2-market/
+repository-code: https://github.com/masumura-lab/drgis-1945-ww2-market
