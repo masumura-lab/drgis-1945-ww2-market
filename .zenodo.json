@@ -1,0 +1,33 @@
+{
+  "upload_type": "dataset",
+  "title": "戦後マーケット（東京区部） / Postwar markets in the Tokyo ward area",
+  "description": "<p>第二次世界大戦後の東京区部に現れた「マーケット」の位置と概要を、1953年の「新興市場地図」をもとに点で示したデータです。</p><p>マーケットとは、特に戦後復興期に使用された用語で、複数の店舗が集合した低層の商業施設を指します。多くは木造の簡素な造りで、戦後は1946年春頃から闇市の場として各地に現れ始めました（石榑・初田 2014）。</p><p>23区の280か所を収録し、棟数・戸数・構造・屋根・階数、マーケット内の店舗（コマ）の用途、通路幅・間口・奥行の寸法などを属性に持ちます。</p><p>Points of the postwar \"markets\" (clusters of small shops, many originating as black markets) in the Tokyo ward area, based on the 1953 \"Shinko Ichiba Chizu\" maps.</p><h4>出典資料 / Sources</h4><ul><li>「新興市場地図」（1953年）</li></ul>",
+  "creators": [
+    {
+      "name": "石榑, 督和"
+    }
+  ],
+  "license": "cc-by-4.0",
+  "keywords": [
+    "第二次世界大戦",
+    "戦災復興",
+    "闇市",
+    "マーケット",
+    "商業施設",
+    "東京",
+    "GIS"
+  ],
+  "language": "jpn",
+  "communities": [
+    {
+      "identifier": "drgis-archive"
+    }
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://masumura-lab.jp/dr_gis/datasets/drgis-1945-ww2-market/",
+      "relation": "isDocumentedBy",
+      "resource_type": "other"
+    }
+  ]
+}

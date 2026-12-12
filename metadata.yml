@@ -1,0 +1,105 @@
+# 災害復興GISデータアーカイブ データセットのメタデータ
+# 旧サイト（masumura.ues.tmu.ac.jp/dr_gis）の「戦後マーケット：東京区部」ページ（データ準備中）と、提供データ markets_202605 をもとに作成。
+
+id: drgis-1945-ww2-market
+title:
+  ja: 戦後マーケット（東京区部）
+  en: Postwar markets in the Tokyo ward area
+description:
+  ja: |
+    第二次世界大戦後の東京区部に現れた「マーケット」の位置と概要を、1953年の「新興市場地図」をもとに点で示したデータです。
+    マーケットとは、特に戦後復興期に使用された用語で、複数の店舗が集合した低層の商業施設を指します。多くは木造の簡素な造りで、戦後は1946年春頃から闇市の場として各地に現れ始めました（石榑・初田 2014）。
+    23区の280か所を収録し、棟数・戸数・構造・屋根・階数、マーケット内の店舗（コマ）の用途、通路幅・間口・奥行の寸法などを属性に持ちます。
+  en: |
+    Points of the postwar "markets" (clusters of small shops, many originating as black markets) in the Tokyo ward area, based on the 1953 "Shinko Ichiba Chizu" maps.
+event: 1945-ww2
+regions: [東京都区部]
+period: "1953"
+version: 1.0.0
+release_date: "2026-12-12"     # TODO: 実際の初回リリース日
+concept_doi: null
+
+creators:                      # TODO: 作成者・所属・作成時期をユーザーに確認
+  - family_name: 石榑
+    given_name: 督和
+contributors: []
+
+license: CC-BY-4.0
+citation_text: 「災害復興GISデータアーカイブ」
+
+sources:
+  - text: 「新興市場地図」（1953年）   # TODO: 作成者・所蔵を確認
+related_publications:
+  - text: 石榑督和・初田香成「「新興市場地図」にみる戦後東京のマーケットの建築的分析」『日本建築学会計画系論文集』79巻705号, pp.2589-2597, 2014
+    doi: 10.3130/aija.79.2589
+method: |
+  石榑督和が研究のために作成したデータの提供を受けた。
+  2026年の移行時に、列名を英語にし、区名（ward）の列を加えた。緯度・経度の列（ジオメトリと同じ値）、GISソフトが付けた列（ObjectId）、写真の添付に関する列（添付ファイルの有無・photo_key・photos）を除いた。構造の「き」は「木」の誤記として直した。
+accuracy: |
+  点はマーケットの位置を示し、範囲は表さない。
+  寸法の単位は間（一部に尺の表記を含む）。
+  一つの番号（id）に複数のマーケットが含まれる場合があり（例：台東区7〜13）、id は一意ではない。
+crs: 6668                       # JGD2011（地理座標）
+
+files:
+  - id: tokyo
+    path: data/tokyo.geojson
+    title: 東京区部
+    geometry_type: Point
+
+attributes:
+  - name: id
+    type: string
+    description: 原図の区ごとの番号（例："葛飾区1"、"台東区7〜13"）。一意ではない
+  - name: ward
+    type: string
+    description: 区名（1953年当時）
+  - name: name
+    type: string
+    description: マーケットの名称
+  - name: address
+    type: string
+    description: 所在地（当時の町名・地番）
+  - name: buildings
+    type: integer
+    description: 棟数
+  - name: units
+    type: string
+    description: 戸数（"約60" のような表記を含む）
+  - name: grade
+    type: string
+    description: 種別（甲・乙・丙）
+  - name: structure
+    type: string
+    description: 構造（例："木"、"木、モルタル"）
+  - name: roof
+    type: string
+    description: 屋根の材料（例："トタン"、"ルーフィング"）
+  - name: floors
+    type: string
+    description: 階数（"中2" は中二階。複数の場合は読点区切り）
+  - name: unit_uses
+    type: string
+    description: マーケット内のコマ（店舗）の用途。原図の表記による
+  - name: map_date
+    type: string
+    description: 原図の作成年月（例："1953/2"）
+  - name: aisle_width_ken
+    type: string
+    description: 通路幅
+    unit: 間
+  - name: frontage_ken
+    type: string
+    description: コマの間口寸法
+    unit: 間
+  - name: depth_ken
+    type: string
+    description: コマの奥行寸法
+    unit: 間
+  - name: map_notes
+    type: string
+    description: 原図に記載の情報（例："共同トイレあり。"）
+
+extra_assets: []
+related_maps: []
+keywords: [第二次世界大戦, 戦災復興, 闇市, マーケット, 商業施設, 東京, GIS]
